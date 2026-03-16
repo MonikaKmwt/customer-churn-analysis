@@ -1,0 +1,1 @@
+print(df['Churn'].value_counts())
